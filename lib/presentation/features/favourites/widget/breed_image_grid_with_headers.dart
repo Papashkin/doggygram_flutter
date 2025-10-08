@@ -1,4 +1,4 @@
-import 'package:flashcards_flutter/core/presentation/image_with_favourite_icon.dart';
+import 'package:doggygram_flutter/core/presentation/image_with_favourite_icon.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_sticky_header/flutter_sticky_header.dart';
 

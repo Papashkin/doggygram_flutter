@@ -1,24 +1,25 @@
-import 'package:flashcards_flutter/core/di/locator.dart';
-import 'package:flashcards_flutter/core/presentation/router.dart';
+import 'package:doggygram_flutter/core/di/locator.dart';
+import 'package:doggygram_flutter/core/presentation/router.dart';
+import 'package:doggygram_flutter/generated/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
-import 'core/localization/generated/l10n.dart';
+import '../../../../generated/l10n.dart';
 
 class DoggyGramApp extends StatelessWidget {
   const DoggyGramApp({super.key});
-  static final _l10n = getIt<I10n>();
+  static final _local = getIt<AppLocalizations>();
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
       localizationsDelegates: [
-        I10n.delegate,
+        AppLocalizations.delegate,
         GlobalMaterialLocalizations.delegate,
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      supportedLocales: I10n.delegate.supportedLocales,
+      supportedLocales: AppLocalizations.delegate.supportedLocales,
       localeResolutionCallback: (deviceLocale, supportedLocales) {
         if (supportedLocales
             .map((e) => e.languageCode)
@@ -28,7 +29,7 @@ class DoggyGramApp extends StatelessWidget {
           return const Locale('en', '');
         }
       },
-      title: _l10n.app_name,
+      title: _local.app_name,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.grey),
       ),

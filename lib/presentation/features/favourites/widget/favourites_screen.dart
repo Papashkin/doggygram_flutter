@@ -1,12 +1,12 @@
-import 'package:flashcards_flutter/core/presentation/constant_components.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/cubit/favourites_cubit.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/favourites_state.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/widget/favourites_screen_content.dart';
+import 'package:doggygram_flutter/core/presentation/constant_components.dart';
+import 'package:doggygram_flutter/generated/l10n.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/cubit/favourites_cubit.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/favourites_state.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/widget/favourites_screen_content.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/di/locator.dart';
-import '../../../../core/localization/generated/l10n.dart';
 import '../../../../core/presentation/error_view.dart';
 
 class FavouritesScreen extends StatefulWidget {
@@ -18,7 +18,7 @@ class FavouritesScreen extends StatefulWidget {
 
 class _FavouriteScreenState extends State<FavouritesScreen> {
   final FavouritesCubit _cubit = getIt.get<FavouritesCubit>();
-  static final _l10n = getIt<I10n>();
+  static final _local = getIt<AppLocalizations>();
 
   @override
   void initState() {
@@ -29,7 +29,7 @@ class _FavouriteScreenState extends State<FavouritesScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Center(child: Text(_l10n.favourites_title))),
+      appBar: AppBar(title: Center(child: Text(_local.favourites_title))),
       body: Center(
         child: BlocBuilder<FavouritesCubit, FavouritesState>(
           bloc: _cubit,

@@ -1,6 +1,6 @@
 import 'package:equatable/equatable.dart';
-import 'package:flashcards_flutter/core/presentation/error_type.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/model/filter_item.dart';
+import 'package:doggygram_flutter/core/presentation/error_type.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/model/filter_item.dart';
 
 import '../breedimages/model/breed_image_item.dart';
 

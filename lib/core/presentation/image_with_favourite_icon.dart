@@ -1,4 +1,4 @@
-import 'package:flashcards_flutter/presentation/features/breedimages/model/breed_image_item.dart';
+import 'package:doggygram_flutter/presentation/features/breedimages/model/breed_image_item.dart';
 import 'package:flutter/material.dart';
 
 Widget imageViewWithFavouriteIcon(

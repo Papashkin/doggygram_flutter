@@ -1,8 +1,8 @@
 import 'package:dio/dio.dart';
-import 'package:flashcards_flutter/core/localization/generated/l10n.dart';
-import 'package:flashcards_flutter/data/service/app_version_service.dart';
-import 'package:flashcards_flutter/presentation/features/breedimages/cubit/breed_images_cubit.dart';
-import 'package:flashcards_flutter/presentation/features/home/cubit/home_cubit.dart';
+import 'package:doggygram_flutter/generated/l10n.dart';
+import 'package:doggygram_flutter/data/service/app_version_service.dart';
+import 'package:doggygram_flutter/presentation/features/breedimages/cubit/breed_images_cubit.dart';
+import 'package:doggygram_flutter/presentation/features/home/cubit/home_cubit.dart';
 import 'package:flutter/foundation.dart';
 import 'package:get_it/get_it.dart';
 import 'package:hive_flutter/adapters.dart';
@@ -20,7 +20,7 @@ final GetIt getIt = GetIt.instance;
 void setup() {
   setupHive();
 
-  getIt.registerLazySingleton(() => I10n());
+  getIt.registerLazySingleton(() => AppLocalizations());
 
   getIt.registerLazySingleton<Dio>(() {
     final Dio dio = Dio();

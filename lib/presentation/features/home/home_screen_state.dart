@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:flashcards_flutter/core/presentation/error_type.dart';
+import 'package:doggygram_flutter/core/presentation/error_type.dart';
 
 import 'model/BreedItem.dart';
 

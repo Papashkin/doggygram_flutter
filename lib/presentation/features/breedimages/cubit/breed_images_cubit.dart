@@ -1,6 +1,6 @@
-import 'package:flashcards_flutter/core/presentation/error_type.dart';
-import 'package:flashcards_flutter/presentation/features/breedimages/breed_images_state.dart';
-import 'package:flashcards_flutter/presentation/features/breedimages/model/breed_image_item.dart';
+import 'package:doggygram_flutter/core/presentation/error_type.dart';
+import 'package:doggygram_flutter/presentation/features/breedimages/breed_images_state.dart';
+import 'package:doggygram_flutter/presentation/features/breedimages/model/breed_image_item.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../data/repository/data_repository.dart';

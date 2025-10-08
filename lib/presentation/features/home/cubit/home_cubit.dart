@@ -1,4 +1,4 @@
-import 'package:flashcards_flutter/presentation/features/home/home_screen_state.dart';
+import 'package:doggygram_flutter/presentation/features/home/home_screen_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../../../data/model/AllBreedsApiModel.dart';
 import '../../../../data/repository/data_repository.dart';
