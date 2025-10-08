@@ -1,4 +1,4 @@
-import 'package:flashcards_flutter/core/presentation/route_paths.dart';
+import 'package:doggygram_flutter/core/presentation/route_paths.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 

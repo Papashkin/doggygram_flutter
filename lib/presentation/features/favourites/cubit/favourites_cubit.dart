@@ -1,8 +1,8 @@
 import 'dart:collection';
 
-import 'package:flashcards_flutter/data/repository/data_repository.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/favourites_state.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/model/filter_item.dart';
+import 'package:doggygram_flutter/data/repository/data_repository.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/favourites_state.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/model/filter_item.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../breedimages/model/breed_image_item.dart';

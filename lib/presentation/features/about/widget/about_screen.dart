@@ -1,23 +1,23 @@
-import 'package:flashcards_flutter/core/presentation/constant_components.dart';
-import 'package:flashcards_flutter/presentation/features/about/about_state.dart';
-import 'package:flashcards_flutter/presentation/features/about/cubit/about_cubit.dart';
+import 'package:doggygram_flutter/core/presentation/constant_components.dart';
+import 'package:doggygram_flutter/generated/l10n.dart';
+import 'package:doggygram_flutter/presentation/features/about/about_state.dart';
+import 'package:doggygram_flutter/presentation/features/about/cubit/about_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../core/di/locator.dart';
-import '../../../../core/localization/generated/l10n.dart';
 
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
-  static final _l10n = getIt<I10n>();
+  static final _local = getIt<AppLocalizations>();
 
   @override
   Widget build(BuildContext context) {
     return BlocProvider(
       create: (_) => getIt.get<AboutCubit>(),
       child: Scaffold(
-        appBar: AppBar(title: Center(child: Text(_l10n.app_name))),
+        appBar: AppBar(title: Center(child: Text(_local.app_name))),
         body: BlocBuilder<AboutCubit, AboutState>(
           builder: (context, state) {
             switch (state) {
@@ -26,7 +26,7 @@ class AboutScreen extends StatelessWidget {
               case Content():
                 return contentAbout(
                   context,
-                  _l10n.about_description,
+                  _local.about_description,
                   state.version,
                 );
             }

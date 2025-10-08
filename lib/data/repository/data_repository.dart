@@ -1,4 +1,4 @@
-import 'package:flashcards_flutter/data/model/BreedImageApiModel.dart';
+import 'package:doggygram_flutter/data/model/BreedImageApiModel.dart';
 
 import '../model/AllBreedsApiModel.dart';
 

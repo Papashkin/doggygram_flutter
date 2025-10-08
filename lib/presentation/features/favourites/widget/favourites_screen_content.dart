@@ -1,7 +1,7 @@
-import 'package:flashcards_flutter/core/presentation/error_view.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/model/filter_item.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/widget/breed_image_grid_with_headers.dart';
-import 'package:flashcards_flutter/presentation/features/favourites/widget/filter_bottom_sheet.dart';
+import 'package:doggygram_flutter/core/presentation/error_view.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/model/filter_item.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/widget/breed_image_grid_with_headers.dart';
+import 'package:doggygram_flutter/presentation/features/favourites/widget/filter_bottom_sheet.dart';
 import 'package:flutter/material.dart';
 
 import '../../breedimages/model/breed_image_item.dart';

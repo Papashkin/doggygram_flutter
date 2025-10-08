@@ -1,5 +1,5 @@
-name: flashcards_flutter
-description: "Flashcards cross-platform app"
+name: doggygram_flutter
+description: "cross-platform app for dog images"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -58,6 +58,7 @@ dev_dependencies:
   hive_generator: ^2.0.0
   build_runner: ^2.4.6
   flutter_intl: ^0.0.1
+  intl_utils: ^2.8.8
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -102,10 +103,10 @@ flutter:
   # see https://flutter.dev/to/font-from-package
 flutter_intl:
   enabled: true
-  class_name: I10n
+  class_name: AppLocalizations
   main_locale: en
-  arb_dir: lib/core/localization/l10n
-  output_dir: lib/core/localization/generated
+  arb_dir: lib/l10n
+  output_dir: lib/generated
 
 flutter_native_splash:
   color: "#FFFFFF"

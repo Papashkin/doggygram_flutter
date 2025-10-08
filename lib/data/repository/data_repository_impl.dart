@@ -1,7 +1,7 @@
 
-import 'package:flashcards_flutter/data/SessionStorage.dart';
-import 'package:flashcards_flutter/data/model/BreedImageApiModel.dart';
-import 'package:flashcards_flutter/data/service/FavoritesService.dart';
+import 'package:doggygram_flutter/data/SessionStorage.dart';
+import 'package:doggygram_flutter/data/model/BreedImageApiModel.dart';
+import 'package:doggygram_flutter/data/service/FavoritesService.dart';
 
 import '../model/AllBreedsApiModel.dart';
 import '../service/ApiService.dart';

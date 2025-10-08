@@ -1,4 +1,4 @@
-import 'package:flashcards_flutter/app.dart';
+import 'package:doggygram_flutter/app.dart';
 import 'package:flutter/material.dart';
 
 import 'core/di/locator.dart';

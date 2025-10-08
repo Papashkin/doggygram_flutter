@@ -1,7 +1,7 @@
-import 'package:flashcards_flutter/core/localization/generated/l10n.dart';
-import 'package:flashcards_flutter/core/presentation/constant_components.dart';
-import 'package:flashcards_flutter/core/presentation/error_view.dart';
-import 'package:flashcards_flutter/presentation/features/home/home_screen_state.dart';
+import 'package:doggygram_flutter/generated/l10n.dart';
+import 'package:doggygram_flutter/core/presentation/constant_components.dart';
+import 'package:doggygram_flutter/core/presentation/error_view.dart';
+import 'package:doggygram_flutter/presentation/features/home/home_screen_state.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
@@ -12,7 +12,7 @@ import 'breeds_view.dart';
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
-  static final _l10n = getIt<I10n>();
+  static final _local = getIt<AppLocalizations>();
 
   @override
   Widget build(BuildContext context) {
@@ -20,7 +20,7 @@ class HomeScreen extends StatelessWidget {
       create: (_) => getIt.get<HomeCubit>(),
       child: Scaffold(
         appBar: AppBar(
-          title: Center(child: Text(_l10n.home_title)),
+          title: Center(child: Text(_local.home_title)),
         ),
         body: BlocBuilder<HomeCubit, HomeScreenState>(
           builder: (context, state) {

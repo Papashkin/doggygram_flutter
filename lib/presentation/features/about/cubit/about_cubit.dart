@@ -1,5 +1,5 @@
 
-import 'package:flashcards_flutter/presentation/features/about/about_state.dart';
+import 'package:doggygram_flutter/presentation/features/about/about_state.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../../../data/service/app_version_service.dart';

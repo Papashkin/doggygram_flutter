@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:flashcards_flutter/data/model/BreedImageApiModel.dart';
+import 'package:doggygram_flutter/data/model/BreedImageApiModel.dart';
 import 'package:retrofit/http.dart';
 import '../model/AllBreedsApiModel.dart';
 
