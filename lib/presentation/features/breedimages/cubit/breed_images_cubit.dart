@@ -1,3 +1,4 @@
+import 'package:doggygram_flutter/core/di/locator.dart';
 import 'package:doggygram_flutter/core/presentation/error_type.dart';
 import 'package:doggygram_flutter/presentation/features/breedimages/breed_images_state.dart';
 import 'package:doggygram_flutter/presentation/features/breedimages/model/breed_image_item.dart';
@@ -7,12 +8,18 @@ import '../../../../data/repository/data_repository.dart';
 
 class BreedImagesCubit extends Cubit<BreedImagesState> {
   final DataRepository repository;
+  final String? breedName;
 
   static List<String> _favourites = [];
 
-  BreedImagesCubit(this.repository) : super(Loading());
+  BreedImagesCubit(this.repository, this.breedName) : super(Loading()) {
+    onBreedNameReceived(breedName);
+  }
 
-  void init(String? breedName) {
+  static BreedImagesCubit create(String? breedName) =>
+      BreedImagesCubit(getIt<DataRepository>(), breedName);
+
+  void onBreedNameReceived(String? breedName) {
     emit(Loading());
     if (breedName != null) {
       getFavourites(breedName);
