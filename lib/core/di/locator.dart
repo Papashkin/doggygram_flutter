@@ -57,8 +57,8 @@ void setup() {
     () => HomeCubit(getIt<DataRepository>()),
   );
 
-  getIt.registerFactory<BreedImagesCubit>(
-    () => BreedImagesCubit(getIt<DataRepository>()),
+  getIt.registerFactoryParam<BreedImagesCubit, String?, void> (
+    (breedName, _) => BreedImagesCubit(getIt<DataRepository>(), breedName),
   );
 
   getIt.registerLazySingleton<FavouritesCubit>(

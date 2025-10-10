@@ -1,4 +1,3 @@
-import 'package:doggygram_flutter/core/di/locator.dart';
 import 'package:doggygram_flutter/core/presentation/bottom_navigation_view.dart';
 import 'package:doggygram_flutter/core/presentation/route_paths.dart';
 import 'package:doggygram_flutter/presentation/features/breedimages/widget/breed_images_screen.dart';
@@ -29,7 +28,7 @@ final mainRouter = GoRouter(
                 final breedName = state.pathParameters['breedName'];
                 return BlocProvider(
                   key: ValueKey(breedName),
-                  create: (_) => getIt.get<BreedImagesCubit>()..init(breedName),
+                  create: (_) => BreedImagesCubit.create(breedName),
                   child: BreedImages2Screen(
                     breedName,
                     key: ValueKey(breedName),
