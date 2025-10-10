@@ -1,6 +1,6 @@
 import 'package:dio/dio.dart';
-import 'package:doggygram_flutter/generated/l10n.dart';
 import 'package:doggygram_flutter/data/service/app_version_service.dart';
+import 'package:doggygram_flutter/generated/l10n.dart';
 import 'package:doggygram_flutter/presentation/features/breedimages/cubit/breed_images_cubit.dart';
 import 'package:doggygram_flutter/presentation/features/home/cubit/home_cubit.dart';
 import 'package:flutter/foundation.dart';
@@ -57,7 +57,7 @@ void setup() {
     () => HomeCubit(getIt<DataRepository>()),
   );
 
-  getIt.registerLazySingleton<BreedImagesCubit>(
+  getIt.registerFactory<BreedImagesCubit>(
     () => BreedImagesCubit(getIt<DataRepository>()),
   );
 
